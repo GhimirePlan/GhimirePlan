@@ -41,6 +41,11 @@ My work includes **C/C++ development, Python-based systems and network modeling,
 Research on Nepali–English text classification using **XLM-RoBERTa** and **SHAP-based explainability**.  
 [Paper](https://doi.org/10.3126/jiee.v8i1.79843) · [Source code](https://github.com/GhimirePlan/AI-Powered-News-Authenticity-Detector) · [Model](https://huggingface.co/planghimire/nepali-english-fake-news-detector)
 
+**[Comparative Analysis of 2.4 GHz and 5 GHz Signal Attenuation in Seismic-Resistant Reinforced Concrete Structures: A Case Study of Kathmandu, Nepal](https://doi.org/10.3126/tj.v6i1.103032)**  
+*First Author · Nepal Engineers' Association Gandaki Province Technical Journal, Vol. 6, 2026*
 
+Research on indoor wireless signal propagation and comparative attenuation of **2.4 GHz and 5 GHz Wi-Fi signals** in seismic-resistant reinforced concrete buildings in Kathmandu, Nepal.
+
+[Paper](https://www.nepjol.info/index.php/TJ/article/view/103029/77292)
 
 **[Portfolio](https://www.plan.com.np/)** · **[LinkedIn](https://www.linkedin.com/in/plan-ghimire)** · **[Contact](mailto:contact@plan.com.np)**
